@@ -1,0 +1,410 @@
+body {
+    background-color: #FFFFFF;
+}
+
+/*tirar os espaços padrões que o navegador coloca nos elementos e facilitar o controle dos tamanhos deles.*/
+
+* {
+    box-sizing: border-box; /* Faz o padding e a borda ficarem dentro do tamanho definido do elemento. */
+    margin: 0;
+    padding: 0;
+}
+
+.Inicio video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    position: absolute; 
+    top: 0; 
+    left: 0;
+}
+
+.Inicio {
+    width: 100%;
+    /*O vh significa viewport height altura da tela*/
+    height: 100vh; /* Faz a seção ocupar a altura inteira da tela. */
+    min-height: 100vh; /* Impede que a seção fique menor que a altura da tela. */
+    position: relative; 
+    overflow: hidden; /* Esconde qualquer parte do vídeo que ultrapasse o espaço da seção. */
+    padding: 0;
+    margin: 0;
+}
+
+
+header {
+    background-color: #702D3A;
+    padding: 1em;
+    text-align: center;
+    width: 100%;
+    position: fixed; /* Mantém o menu parado no topo mesmo quando a página rola. */
+    top: 0;
+    left: 0;
+    z-index: 10; /* Faz o menu ficar na frente dos outros elementos. */
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    gap: 20px;
+}
+
+p {
+    color: #080808;
+    font-family: Arial, sans-serif;
+    text-align: start;
+    font-size: 16px;
+    line-height: 1.7; /* Aumenta o espaço entre as linhas do texto. */
+    margin-bottom: 15px; /* Cria um espaço abaixo de cada parágrafo. */
+}
+
+
+.barra-navegacao ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.barra-navegacao a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bolder;
+    position: relative; 
+}
+
+.barra-navegacao a:hover {
+    color: #080808;
+    text-decoration: underline; 
+}
+
+h2 {
+    font-family: Georgia, serif;
+    color: #702D3A;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    color: #702D3A;
+}
+
+
+h3 {
+    font-family: Georgia, serif;
+    color: #080808;
+}
+
+.Apresentacao {
+    background-color: #E9D9BD;
+}
+
+.Passado {
+    background-color: #080808;
+}
+
+.Presente {
+    background-color: #702D3A;
+}
+
+.Futuro {
+    background-color: #E9D9BD;
+}
+
+.Galeria {
+    background-color: #080808;
+}
+
+.Playlist {
+    background-color: #702D3A;
+}
+
+.Saiba-mais {
+    background-color: #E9D9BD;
+}
+
+
+/* em vez de fazer cada seção uma por uma coloco elas dessa maneira abaixo pra facilitar*/
+/*A vírgula separa os seletores ela indica que todos eles vão receber as mesmas propriedades.*/
+/*https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/Selector_list?utm_source=chatgpt.com*/
+.Apresentacao,
+.Passado,
+.Presente,
+.Futuro {
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    gap: 40px; 
+    padding: 50px 10%; 
+}
+
+/*isso é pra arrumar o textos do site*/
+.texto {
+    width: 50%;
+    max-width: 450px; /* Impede que o texto fique maior que 450 pixels. */
+}
+
+.Apresentacao img,
+.Passado img,
+.Presente img,
+.Futuro img {
+    width: 40%;
+    max-width: 400px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+
+.Passado h2,
+.Galeria h2 {
+    color: #E9D9BD;
+}
+
+.Presente h2,
+.Playlist h2 {
+    color: #FFFFFF;
+}
+
+.Apresentacao h2,
+.Futuro h2,
+.Saiba-mais h2 {
+    color: #702D3A;
+}
+
+
+
+.Passado p,
+.Galeria p,
+.Presente p,
+.Playlist p {
+    color: #FFFFFF;
+}
+
+
+
+.Galeria p {
+    margin-bottom: 25px;
+}
+
+.Galeria {
+    padding: 40px;
+    text-align: center;
+}
+
+.Galeria h2 {
+    margin-bottom: 15px;
+}
+
+
+
+.Imagens {
+    display: flex; 
+    justify-content: center; 
+    gap: 20px; 
+    flex-wrap: wrap; 
+}
+
+
+.card {
+    background-color: #702D3A;
+    width: 200px;
+    padding: 15px;
+    border: 1px solid #E9D9BD; /* Adiciona uma borda fina ao redor do card. */
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #FFFFFF;
+}
+
+
+
+.Playlist {
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 40px; 
+    padding: 50px 10%;
+}
+
+
+.texto-playlist {
+    width: 50%;
+    max-width: 450px;
+}
+
+
+
+.capa-musica img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover; /* Faz a capa preencher o espaço sem ficar achatada. */
+    border-radius: 10px;
+}
+
+
+
+
+.Saiba-mais {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.Saiba-mais p {
+    text-align: center;
+}
+
+
+
+.links-saiba-mais {
+    display: flex; 
+    justify-content: center; 
+    gap: 20px; 
+    flex-wrap: wrap; 
+    margin-top: 25px;
+}
+
+
+
+.links-saiba-mais a {
+    background-color: #FFFFFF;
+    color: #080808;
+    text-decoration: none;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.links-saiba-mais a:hover {
+    transform: scale(1.03); /* Aumenta um pouco o link quando o mouse passa por cima. */
+}
+
+
+/* efeitos nas imagens */
+
+img:hover {
+    transform: scale(1.03); /* Aumenta um pouco a imagem quando o mouse passa por cima. */
+}
+
+
+
+
+.rodape {
+    background-color: #702D3A;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    display: flex; 
+    gap: 12px;
+    text-align: center;
+    padding: 20px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rodape p {
+    color: #FFFFFF;
+    text-align: center;
+    padding: 10px;
+    margin: 0;
+}
+
+
+
+
+@media (max-width: 768px) { 
+
+    
+
+    .Apresentacao,
+    .Passado,
+    .Presente,
+    .Futuro,
+    .Playlist {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+    }
+
+
+
+    .texto,
+    .texto-playlist {
+        width: 100%;
+    }
+
+    
+
+    .Apresentacao img,
+    .Passado img,
+    .Presente img,
+    .Futuro img {
+        width: 80%;
+        max-width: 300px;
+    }
+
+    .capa-musica img {
+        width: 200px;
+        height: 200px;
+    }
+
+    
+
+    .barra-navegacao ul {
+        flex-wrap: wrap; 
+        gap: 10px;
+    }
+
+   
+    .Galeria,
+    .Saiba-mais {
+        padding: 25px;
+    }
+
+}
+
+
+/* Usei o hover para fazer o link e as imagens aumentarem um pouquinho quando passo o mouse por cima. O scale controla o tamanho do elemento.
+Fonte: https://developer.mozilla.org/pt-BR/docs/Web/CSS/:hover
+Fonte: https://developer.mozilla.org/pt-BR/docs/Web/CSS/transform
+*/
+
+
+/* Usei o media query para adaptar o site às telas menores, como celulares e tablets.
+Fonte: https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_media_queries/Using_media_queries
+*/
+
+
+/* Mudei a direção dos elementos para ficarem um embaixo do outro nas telas menores, facilitando a visualização no celular.
+Fonte: https://developer.mozilla.org/pt-BR/docs/Web/CSS/flex-direction
+*/
+
+
+/* Aumentei a largura dos textos para ocuparem todo o espaço disponível nas telas menores.
+Fonte: https://developer.mozilla.org/pt-BR/docs/Web/CSS/width
+*/
+
+
+/* Ajustei o tamanho das imagens para não ficarem muito grandes no celular, deixando um limite de 300 pixels.
+Fonte: https://developer.mozilla.org/pt-BR/docs/Web/CSS/max-width
+*/
+
+
+/* Diminui o tamanho da capa da música para ela ficar adequada à tela do celular.
+Fonte: https://developer.mozilla.org/pt-BR/docs/Web/CSS/width
+Fonte: https://developer.mozilla.org/pt-BR/docs/Web/CSS/height
+*/
+
+
+/* Permiti que os links do menu passem para outra linha quando não tiver espaço suficiente na tela.
+Fonte: https://developer.mozilla.org/pt-BR/docs/Web/CSS/flex-wrap
+*/
+
+
+/* Diminuí o espaço interno dessas seções para elas se ajustarem melhor às telas menores.
+Fonte: https://developer.mozilla.org/pt-BR/docs/Web/CSS/padding
+*/
